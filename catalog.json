@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T13:19:58Z",
+  "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
+  "plugins": [
+    {
+      "pluginId": "com.bilab.plugin.audio.ort",
+      "displayName": "GTCRN ONNX Runtime Audio Enhancer",
+      "summary": "Standalone GTCRN DNS3 ONNX model and ONNX Runtime native libraries for speech denoising and enhancement.",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minHostVersionCode": 1,
+      "minApiLevel": 1,
+      "maxApiLevel": 1,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "fileName": "bilab-audio-ort-v1.0.0.bilp",
+      "sizeBytes": 24803082,
+      "sha256": "efad1485f101594865c6fa79497b08f94910394f16d8d3ea51c79ffa1975257c",
+      "releaseTag": "v1.0.0",
+      "downloadUrls": [
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.0/bilab-audio-ort-v1.0.0.bilp"
+      ],
+      "displayNameZh": "GTCRN 神经网络语音增强（ONNX Runtime）",
+      "displayNameZhHant": "GTCRN 神經網路語音增強（ONNX Runtime）",
+      "summaryZh": "提供 GTCRN DNS3 ONNX 模型与 ONNX Runtime 原生运行时，启用播放器神经降噪与人声增强。",
+      "summaryZhHant": "提供 GTCRN DNS3 ONNX 模型與 ONNX Runtime 原生執行環境，啟用播放器神經降噪與人聲增強。"
+    },
+    {
+      "pluginId": "com.bilab.plugin.frame.rife",
+      "displayName": "QCOM & RIFE v4.6 Frame Interpolation",
+      "summary": "Standalone QCOM block-match motion and RIFE v4.6 ncnn/Vulkan frame interpolation runtime + weights.",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minHostVersionCode": 1,
+      "minApiLevel": 1,
+      "maxApiLevel": 1,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "fileName": "bilab-frame-rife-v1.0.0.bilp",
+      "sizeBytes": 17303223,
+      "sha256": "e1558f5427d22bf154af99b5800864a145c9136a91baa2c8023fb56ddc79630f",
+      "releaseTag": "v1.0.0",
+      "downloadUrls": [
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.0/bilab-frame-rife-v1.0.0.bilp"
+      ],
+      "displayNameZh": "视频实时插帧运行时（QCOM & RIFE v4.6）",
+      "displayNameZhHant": "影片即時補幀執行環境（QCOM & RIFE v4.6）",
+      "summaryZh": "提供 QCOM 运动块匹配与 RIFE v4.6 Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。",
+      "summaryZhHant": "提供 QCOM 運動塊匹配與 RIFE v4.6 Vulkan/ncnn 補幀引擎、視窗幾何庫及模型權重。"
+    }
+  ]
+}

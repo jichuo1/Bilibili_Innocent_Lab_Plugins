@@ -1,0 +1,21 @@
+name: Validate Plugin Catalog
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate catalog.json schema and constraints
+        run: python3 scripts/merge_catalog.py --validate catalog.json
