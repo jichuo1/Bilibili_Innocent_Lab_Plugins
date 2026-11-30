@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:19:58Z",
+  "generatedAt": "2026-11-30T16:28:38Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -52,6 +52,31 @@
       "displayNameZhHant": "影片即時補幀執行環境（QCOM & RIFE v4.6）",
       "summaryZh": "提供 QCOM 运动块匹配与 RIFE v4.6 Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。",
       "summaryZhHant": "提供 QCOM 運動塊匹配與 RIFE v4.6 Vulkan/ncnn 補幀引擎、視窗幾何庫及模型權重。"
+    },
+    {
+      "pluginId": "com.bilab.plugin.comment.classifier",
+      "displayName": "AI 评论分类器运行时（OjinjinNet + MeguvizCAC）",
+      "summary": "Unified ONNX Runtime native runtime & WordPiece/ByteFallback tokenizers supporting on-demand OjinjinNet v1.5, MeguvizCAC v0.3/v0.2, and custom local ONNX models.",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minHostVersionCode": 1,
+      "minApiLevel": 2,
+      "maxApiLevel": 2,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "fileName": "bilab-comment-classifier-v1.0.0.bilp",
+      "sizeBytes": 24703622,
+      "sha256": "8fe897446bb1b7d2d15a088a751264bb1de9de0e7c070c0655f0cb308aac3c54",
+      "releaseTag": "comment-classifier-v1.0.0",
+      "downloadUrls": [
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.0.0/bilab-comment-classifier-v1.0.0.bilp"
+      ],
+      "displayNameZh": "AI 评论分类器运行时（OjinjinNet + MeguvizCAC）",
+      "displayNameZhHant": "AI 評論分類器執行環境（OjinjinNet + MeguvizCAC）",
+      "summaryZh": "提供精简版 ONNX Runtime 原生推理运行时与统一分词/双图早退引擎，零权重打包，支持按需下载 OjinjinNet v1.5、MeguvizCAC v0.3/v0.2 与自定义本地模型。",
+      "summaryZhHant": "提供精簡版 ONNX Runtime 原生推論執行環境與統一分詞/雙圖早退引擎，零權重打包，支援按需下載 OjinjinNet v1.5、MeguvizCAC v0.3/v0.2 與自訂本機模型。"
     }
   ]
 }
