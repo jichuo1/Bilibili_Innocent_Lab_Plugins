@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T16:07:38Z",
+  "generatedAt": "2026-12-06T16:57:09Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -77,6 +77,28 @@
       "displayNameZhHant": "AI 評論分類器執行環境（OjinjinNet + MeguvizCAC）",
       "summaryZh": "提供精简版 ONNX Runtime 原生推理运行时与统一分词/双图早退引擎，零权重打包，支持按需下载 OjinjinNet v1.5、MeguvizCAC v0.3/v0.2 与自定义本地模型。",
       "summaryZhHant": "提供精簡版 ONNX Runtime 原生推論執行環境與統一分詞/雙圖早退引擎，零權重打包，支援按需下載 OjinjinNet v1.5、MeguvizCAC v0.3/v0.2 與自訂本機模型。"
+    },
+    {
+      "pluginId": "com.bilab.plugin.sponsorblock",
+      "displayName": "商单片段跳过（SponsorBlock）",
+      "summary": "Standalone pure-DEX SponsorBlock client with 3 community server presets (bsb.prts.cc, bsb.nkbe.top, bsb.mugendaimewtype.com) and optional custom HTTPS endpoint.",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minHostVersionCode": 1,
+      "minApiLevel": 2,
+      "maxApiLevel": 2,
+      "supportedAbis": [],
+      "fileName": "bilab-sponsorblock-v1.0.0.bilp",
+      "sizeBytes": 18722,
+      "sha256": "9be5503e9545dba7fa0014fb30b35897af1f1363b064babb10fb4d9909817f3d",
+      "releaseTag": "sponsorblock-v1.0.0",
+      "downloadUrls": [
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/sponsorblock-v1.0.0/bilab-sponsorblock-v1.0.0.bilp"
+      ],
+      "displayNameZh": "商单片段跳过（SponsorBlock）",
+      "displayNameZhHant": "商單片段略過（SponsorBlock）",
+      "summaryZh": "独立纯 DEX 商单片段跳过插件，内置 3 个社区服务器预设（bsb.prts.cc、bsb.nkbe.top、bsb.mugendaimewtype.com）与可选自定义 HTTPS 地址，可在插件设置中切换。",
+      "summaryZhHant": "獨立純 DEX 商單片段略過外掛，內建 3 個社群伺服器預設（bsb.prts.cc、bsb.nkbe.top、bsb.mugendaimewtype.com）與可選自訂 HTTPS 位址，可在外掛設定中切換。"
     }
   ]
 }
