@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:57:09Z",
+  "generatedAt": "2026-12-06T18:58:11Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -56,9 +56,9 @@
     {
       "pluginId": "com.bilab.plugin.comment.classifier",
       "displayName": "AI 评论分类器运行时（OjinjinNet + MeguvizCAC）",
-      "summary": "Unified ONNX Runtime native runtime & WordPiece/ByteFallback tokenizers supporting on-demand OjinjinNet v1.5, MeguvizCAC v0.3/v0.2, and custom local ONNX models.",
-      "versionCode": 2,
-      "versionName": "1.0.1",
+      "summary": "Unified ONNX Runtime native runtime & tokenizers supporting on-demand OjinjinNet, MeguvizCAC, and custom local ONNX models.",
+      "versionCode": 3,
+      "versionName": "1.1.0",
       "minHostVersionCode": 1,
       "minApiLevel": 2,
       "maxApiLevel": 2,
@@ -66,17 +66,17 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "fileName": "bilab-comment-classifier-v1.0.1.bilp",
-      "sizeBytes": 24705751,
-      "sha256": "65045b1e0c34dd1c9c79b5cc78ba05f9c6def1e8decc91abc0503987f19851a5",
-      "releaseTag": "comment-classifier-v1.0.1",
+      "fileName": "bilab-comment-classifier-v1.1.0.bilp",
+      "sizeBytes": 24803687,
+      "sha256": "77ac63fabf37bb7a0a5ab78af8e196afae2a38b091900e81d31d8e2e26e9e606",
+      "releaseTag": "comment-classifier-v1.1.0",
       "downloadUrls": [
-        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.0.1/bilab-comment-classifier-v1.0.1.bilp"
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.0/bilab-comment-classifier-v1.1.0.bilp"
       ],
       "displayNameZh": "AI 评论分类器运行时（OjinjinNet + MeguvizCAC）",
       "displayNameZhHant": "AI 評論分類器執行環境（OjinjinNet + MeguvizCAC）",
-      "summaryZh": "提供精简版 ONNX Runtime 原生推理运行时与统一分词/双图早退引擎，零权重打包，支持按需下载 OjinjinNet v1.5、MeguvizCAC v0.3/v0.2 与自定义本地模型。",
-      "summaryZhHant": "提供精簡版 ONNX Runtime 原生推論執行環境與統一分詞/雙圖早退引擎，零權重打包，支援按需下載 OjinjinNet v1.5、MeguvizCAC v0.3/v0.2 與自訂本機模型。"
+      "summaryZh": "提供精简版 ONNX Runtime 原生推理运行时与统一分词/级联推理引擎，零权重打包，支持按需下载 OjinjinNet、MeguvizCAC 与自定义本地模型。",
+      "summaryZhHant": "提供精簡版 ONNX Runtime 原生推論執行環境與統一分詞/級聯推論引擎，零權重打包，支援按需下載 OjinjinNet、MeguvizCAC 與自訂本機模型。"
     },
     {
       "pluginId": "com.bilab.plugin.sponsorblock",
