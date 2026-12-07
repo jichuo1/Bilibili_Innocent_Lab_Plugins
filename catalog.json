@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:58:11Z",
+  "generatedAt": "2026-12-07T07:09:33Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -57,8 +57,8 @@
       "pluginId": "com.bilab.plugin.comment.classifier",
       "displayName": "AI 评论分类器运行时（OjinjinNet + MeguvizCAC）",
       "summary": "Unified ONNX Runtime native runtime & tokenizers supporting on-demand OjinjinNet, MeguvizCAC, and custom local ONNX models.",
-      "versionCode": 3,
-      "versionName": "1.1.0",
+      "versionCode": 4,
+      "versionName": "1.1.1",
       "minHostVersionCode": 1,
       "minApiLevel": 2,
       "maxApiLevel": 2,
@@ -66,12 +66,12 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "fileName": "bilab-comment-classifier-v1.1.0.bilp",
-      "sizeBytes": 24803687,
-      "sha256": "77ac63fabf37bb7a0a5ab78af8e196afae2a38b091900e81d31d8e2e26e9e606",
-      "releaseTag": "comment-classifier-v1.1.0",
+      "fileName": "bilab-comment-classifier-v1.1.1.bilp",
+      "sizeBytes": 24817008,
+      "sha256": "3dd8b5c6b14293662bfc9714ced27b0a6e0a8a3de08b0afdc901397c78f69452",
+      "releaseTag": "comment-classifier-v1.1.1",
       "downloadUrls": [
-        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.0/bilab-comment-classifier-v1.1.0.bilp"
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.1/bilab-comment-classifier-v1.1.1.bilp"
       ],
       "displayNameZh": "AI 评论分类器运行时（OjinjinNet + MeguvizCAC）",
       "displayNameZhHant": "AI 評論分類器執行環境（OjinjinNet + MeguvizCAC）",
