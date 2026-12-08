@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:09:33Z",
+  "generatedAt": "2026-12-08T16:42:33Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -32,8 +32,8 @@
       "pluginId": "com.bilab.plugin.frame.rife",
       "displayName": "QCOM & RIFE v4.6 Frame Interpolation",
       "summary": "Standalone QCOM block-match motion and RIFE v4.6 ncnn/Vulkan frame interpolation runtime + weights.",
-      "versionCode": 2,
-      "versionName": "1.0.1",
+      "versionCode": 3,
+      "versionName": "1.0.2",
       "minHostVersionCode": 1,
       "minApiLevel": 1,
       "maxApiLevel": 1,
@@ -41,12 +41,12 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "fileName": "bilab-frame-rife-v1.0.1.bilp",
-      "sizeBytes": 17303223,
-      "sha256": "e93a20fa24cce83f26d99425cf7b2a7984b0a32daed7cd57b8ff04d71abffed1",
-      "releaseTag": "v1.0.1",
+      "fileName": "bilab-frame-rife-v1.0.2.bilp",
+      "sizeBytes": 17303358,
+      "sha256": "bdb50d16aa118dda1d3ecef49c4334bbf582baa33fae0c6941f74ae5ba086548",
+      "releaseTag": "v1.0.2",
       "downloadUrls": [
-        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.1/bilab-frame-rife-v1.0.1.bilp"
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.2/bilab-frame-rife-v1.0.2.bilp"
       ],
       "displayNameZh": "视频实时插帧运行时（QCOM & RIFE v4.6）",
       "displayNameZhHant": "影片即時補幀執行環境（QCOM & RIFE v4.6）",
