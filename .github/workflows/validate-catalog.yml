@@ -19,3 +19,9 @@ jobs:
 
       - name: Validate catalog.json schema and constraints
         run: python3 scripts/merge_catalog.py --validate catalog.json
+
+      - name: Verify README.md is synchronized with catalog.json
+        run: python3 scripts/sync_readme.py --check --catalog catalog.json --readme README.md --repository jichuo1/Bilibili_Innocent_Lab_Plugins --standards-repo jichuo1/Bilibili_Innocent_Lab_Plugin_Standard
+
+      - name: Run README sync unit tests
+        run: python3 scripts/test_sync_readme.py
