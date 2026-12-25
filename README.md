@@ -12,6 +12,10 @@
 [![交流群](https://img.shields.io/badge/Telegram-%E4%BA%A4%E6%B5%81%E7%BE%A4-26A5E4?style=flat-square&logo=telegram&labelColor=2d3a55)](https://t.me/Bilibili_Innocent_Lab)
 <!-- END:AUTO_HEADER_BADGES -->
 
+[![License: AGPLNC-3.0-Strict](https://img.shields.io/badge/License-AGPLNC--3.0--Strict-darkred.svg)](LICENSE)
+[![License: Apache 2.0-NC](https://img.shields.io/badge/License-Apache_2.0--NC-red.svg)](LICENSE-APACHENC)
+[![License: AGPL-3.0-or-later](https://img.shields.io/badge/License-AGPL--3.0--or--later-blue.svg)](LICENSE-AGPL-3.0)
+
 ### 面向 Bilibili Innocent Lab 的官方扩展插件仓库
 
 语音增强 · 视频插帧 · AI 评论分类 · 商单跳过<br>
@@ -193,3 +197,4 @@
 - 使用本仓库分发的插件及主模块功能前，请仔细阅读主仓库的 [**声明与风险**](https://github.com/jichuo1/Bilibili_Innocent_Lab#声明与风险)。
 - 如遇到下载失败、版本兼容或运行时异常，请在 [主仓库 Issues](https://github.com/jichuo1/Bilibili_Innocent_Lab/issues) 中附带复现信息与脱敏诊断记录反馈。
 - 本仓库发布的插件包内所包含的第三方开源引擎与模型权重（如 ONNX Runtime、GTCRN、ncnn、RIFE v4.6 等）均保留其原有开源协议。
+- 本仓库原创内容（目录、脚本与说明）采用多协议可选发布（使用者可任选其一遵守）：[AGPLNC-3.0-Strict](LICENSE)（`LicenseRef-AGPLNC-3.0-Strict`）、[Apache 2.0-NC](LICENSE-APACHENC)（`LicenseRef-Apache-2.0-NC`）或[GNU Affero General Public License v3.0 or later](LICENSE-AGPL-3.0)（`AGPL-3.0-or-later`，与主仓库一致）。组合 SPDX 表达式：`LicenseRef-AGPLNC-3.0-Strict OR LicenseRef-Apache-2.0-NC OR AGPL-3.0-or-later`。
