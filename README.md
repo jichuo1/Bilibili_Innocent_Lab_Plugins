@@ -3,7 +3,7 @@
 <img src="banner.svg" alt="Bilibili Innocent Lab Plugin Repository" width="100%">
 
 <!-- BEGIN:AUTO_HEADER_BADGES -->
-[![插件收录](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E6%8F%92%E4%BB%B6-4%20%E4%B8%AA-00AEEC?style=flat-square&labelColor=2d3a55)](#官方插件)
+[![插件收录](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E6%8F%92%E4%BB%B6-5%20%E4%B8%AA-00AEEC?style=flat-square&labelColor=2d3a55)](#官方插件)
 [![插件格式](https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-.bilp%20v2-FB7299?style=flat-square&labelColor=2d3a55)](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugin_Standard/blob/main/docs/bilp-format.md)
 [![支持架构](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a%20%7C%20Pure%20DEX-2d3a55?style=flat-square&labelColor=2d3a55)](#官方插件)
 [![主项目](https://img.shields.io/badge/%E4%B8%BB%E9%A1%B9%E7%9B%AE-Bilibili%20Innocent%20Lab-00AEEC?style=flat-square&logo=github&labelColor=2d3a55)](https://github.com/jichuo1/Bilibili_Innocent_Lab)
@@ -61,7 +61,7 @@
 ## 官方插件
 
 <!-- BEGIN:AUTO_PLUGINS_SUMMARY -->
-目录最近同步：`2026-12-24T09:18:31Z` · 当前共收录 **4** 个官方签名 `.bilp` 插件（各插件采用独立 Release Tag 发布，完整版本归档见 [Releases 页面](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases)）。
+目录最近同步：`2026-12-27T17:02:56Z` · 当前共收录 **5** 个官方签名 `.bilp` 插件（各插件采用独立 Release Tag 发布，完整版本归档见 [Releases 页面](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases)）。
 <!-- END:AUTO_PLUGINS_SUMMARY -->
 
 <!-- BEGIN:AUTO_PLUGINS_TABLE -->
@@ -71,6 +71,7 @@
 | **视频实时插帧运行时（QCOM & RIFE v4.6）**<br>`com.bilab.plugin.frame.rife` | 提供 QCOM 运动块匹配与 RIFE v4.6 Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.0.4`<br><sub>API 1</sub> | `16.50 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.4/bilab-frame-rife-v1.0.4.bilp) |
 | **AI 评论分类器运行时（OjinjinNet + MeguvizCAC）**<br>`com.bilab.plugin.comment.classifier` | 提供精简版 ONNX Runtime 原生推理运行时与统一分词/级联推理引擎，零权重打包，支持按需下载 OjinjinNet、MeguvizCAC 与自定义本地模型。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.1.3`<br><sub>API 2</sub> | `25.28 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.3/bilab-comment-classifier-v1.1.3.bilp) |
 | **商单片段跳过（SponsorBlock）**<br>`com.bilab.plugin.sponsorblock` | 独立纯 DEX 商单片段跳过插件，内置 3 个社区服务器预设（bsb.prts.cc、bsb.nkbe.top、bsb.mugendaimewtype.com）与可选自定义 HTTPS 地址，可在插件设置中切换。 | `纯 DEX（全架构）` | `v1.0.0`<br><sub>API 2</sub> | `18.28 KiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/sponsorblock-v1.0.0/bilab-sponsorblock-v1.0.0.bilp) |
+| **超分自动场景识别运行时（MobileNetV3-Small INT8）**<br>`com.bilab.plugin.visual.sr_cls` | 提供 MobileNetV3-Small INT8（BIL2）场景识别权重与 ARM NEON 原生推理库，仅在开启「画质增强 → 实时自动」时按需加载，动态切换 2D 动漫与实拍/通用超分方案。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.0.0`<br><sub>API 2</sub> | `1.16 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/visual-sr-cls-v1.0.0/bilab-visual-sr-cls-v1.0.0.bilp) |
 <!-- END:AUTO_PLUGINS_TABLE -->
 
 <!-- BEGIN:AUTO_CHECKSUMS -->
@@ -85,6 +86,7 @@
 | `com.bilab.plugin.frame.rife` | `bilab-frame-rife-v1.0.4.bilp` | [`v1.0.4`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/v1.0.4) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.4/SHA256SUMS.txt)) | `17304291` | `67c0bf03600bc6b13257e1f685f6f20d868b7f334077af8f6fa7a0019ea1312d` |
 | `com.bilab.plugin.comment.classifier` | `bilab-comment-classifier-v1.1.3.bilp` | [`comment-classifier-v1.1.3`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/comment-classifier-v1.1.3) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.3/SHA256SUMS.txt)) | `26503183` | `723f07054a8001b1406b2a71f62054dbc8c27e2ae6064af743469181ea2caa56` |
 | `com.bilab.plugin.sponsorblock` | `bilab-sponsorblock-v1.0.0.bilp` | [`sponsorblock-v1.0.0`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/sponsorblock-v1.0.0) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/sponsorblock-v1.0.0/SHA256SUMS.txt)) | `18722` | `9be5503e9545dba7fa0014fb30b35897af1f1363b064babb10fb4d9909817f3d` |
+| `com.bilab.plugin.visual.sr_cls` | `bilab-visual-sr-cls-v1.0.0.bilp` | [`visual-sr-cls-v1.0.0`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/visual-sr-cls-v1.0.0) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/visual-sr-cls-v1.0.0/SHA256SUMS.txt)) | `1214826` | `2dfb52045bac2fdad84b12517c38eef23bda81a193d142418943324c93110d16` |
 
 </details>
 <!-- END:AUTO_CHECKSUMS -->

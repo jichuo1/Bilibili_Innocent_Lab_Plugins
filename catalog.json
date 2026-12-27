@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T09:18:31Z",
+  "generatedAt": "2026-12-27T17:02:56Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -99,6 +99,31 @@
       "displayNameZhHant": "商單片段略過（SponsorBlock）",
       "summaryZh": "独立纯 DEX 商单片段跳过插件，内置 3 个社区服务器预设（bsb.prts.cc、bsb.nkbe.top、bsb.mugendaimewtype.com）与可选自定义 HTTPS 地址，可在插件设置中切换。",
       "summaryZhHant": "獨立純 DEX 商單片段略過外掛，內建 3 個社群伺服器預設（bsb.prts.cc、bsb.nkbe.top、bsb.mugendaimewtype.com）與可選自訂 HTTPS 位址，可在外掛設定中切換。"
+    },
+    {
+      "pluginId": "com.bilab.plugin.visual.sr_cls",
+      "displayName": "Super-Resolution Auto Scene Classifier",
+      "summary": "Standalone MobileNetV3-Small INT8 scene classifier weights and ARM NEON native kernel for Super-Resolution Auto mode (2D anime vs live/general).",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minHostVersionCode": 1,
+      "minApiLevel": 2,
+      "maxApiLevel": 2,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "fileName": "bilab-visual-sr-cls-v1.0.0.bilp",
+      "sizeBytes": 1214826,
+      "sha256": "2dfb52045bac2fdad84b12517c38eef23bda81a193d142418943324c93110d16",
+      "releaseTag": "visual-sr-cls-v1.0.0",
+      "downloadUrls": [
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/visual-sr-cls-v1.0.0/bilab-visual-sr-cls-v1.0.0.bilp"
+      ],
+      "displayNameZh": "超分自动场景识别运行时（MobileNetV3-Small INT8）",
+      "displayNameZhHant": "超分自動場景識別執行環境（MobileNetV3-Small INT8）",
+      "summaryZh": "提供 MobileNetV3-Small INT8（BIL2）场景识别权重与 ARM NEON 原生推理库，仅在开启「画质增强 → 实时自动」时按需加载，动态切换 2D 动漫与实拍/通用超分方案。",
+      "summaryZhHant": "提供 MobileNetV3-Small INT8（BIL2）場景識別權重與 ARM NEON 原生推論庫，僅於開啟「畫質增強 → 即時自動」時按需載入，動態切換 2D 動漫與實拍/通用超分方案。"
     }
   ]
 }
