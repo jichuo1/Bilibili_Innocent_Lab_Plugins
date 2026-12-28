@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:02:56Z",
+  "generatedAt": "2026-12-28T11:52:16Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -30,28 +30,28 @@
     },
     {
       "pluginId": "com.bilab.plugin.frame.rife",
-      "displayName": "QCOM & RIFE v4.6 Frame Interpolation",
-      "summary": "Standalone QCOM block-match motion and RIFE v4.6 ncnn/Vulkan frame interpolation runtime + weights.",
-      "versionCode": 5,
-      "versionName": "1.0.4",
+      "displayName": "QCOM & RIFE v4.22 Lite Frame Interpolation",
+      "summary": "Standalone QCOM block-match motion and RIFE v4.22 Lite ncnn/Vulkan frame interpolation runtime + weights.",
+      "versionCode": 7,
+      "versionName": "1.1.1",
       "minHostVersionCode": 1,
-      "minApiLevel": 1,
-      "maxApiLevel": 1,
+      "minApiLevel": 2,
+      "maxApiLevel": 2,
       "supportedAbis": [
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "fileName": "bilab-frame-rife-v1.0.4.bilp",
-      "sizeBytes": 17304291,
-      "sha256": "67c0bf03600bc6b13257e1f685f6f20d868b7f334077af8f6fa7a0019ea1312d",
-      "releaseTag": "v1.0.4",
+      "fileName": "bilab-frame-rife-v1.1.1.bilp",
+      "sizeBytes": 15796699,
+      "sha256": "549f1d1af01a0c14d53d0b49f3836d56d46df3cefb5e68fd61c93cad2bb24c67",
+      "releaseTag": "frame-rife-v1.1.1",
       "downloadUrls": [
-        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.4/bilab-frame-rife-v1.0.4.bilp"
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/frame-rife-v1.1.1/bilab-frame-rife-v1.1.1.bilp"
       ],
-      "displayNameZh": "视频实时插帧运行时（QCOM & RIFE v4.6）",
-      "displayNameZhHant": "影片即時補幀執行環境（QCOM & RIFE v4.6）",
-      "summaryZh": "提供 QCOM 运动块匹配与 RIFE v4.6 Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。",
-      "summaryZhHant": "提供 QCOM 運動塊匹配與 RIFE v4.6 Vulkan/ncnn 補幀引擎、視窗幾何庫及模型權重。"
+      "displayNameZh": "视频实时插帧运行时（QCOM & RIFE v4.22 Lite）",
+      "displayNameZhHant": "影片即時補幀執行環境（QCOM & RIFE v4.22 Lite）",
+      "summaryZh": "提供 QCOM 运动块匹配与 RIFE v4.22 Lite Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。",
+      "summaryZhHant": "提供 QCOM 運動塊匹配與 RIFE v4.22 Lite Vulkan/ncnn 補幀引擎、視窗幾何庫及模型權重。"
     },
     {
       "pluginId": "com.bilab.plugin.comment.classifier",

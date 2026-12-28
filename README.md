@@ -61,14 +61,14 @@
 ## 官方插件
 
 <!-- BEGIN:AUTO_PLUGINS_SUMMARY -->
-目录最近同步：`2026-12-27T17:02:56Z` · 当前共收录 **5** 个官方签名 `.bilp` 插件（各插件采用独立 Release Tag 发布，完整版本归档见 [Releases 页面](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases)）。
+目录最近同步：`2026-12-28T11:52:16Z` · 当前共收录 **5** 个官方签名 `.bilp` 插件（各插件采用独立 Release Tag 发布，完整版本归档见 [Releases 页面](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases)）。
 <!-- END:AUTO_PLUGINS_SUMMARY -->
 
 <!-- BEGIN:AUTO_PLUGINS_TABLE -->
 | 插件名称 | 功能说明 | 支持架构 | 当前版本 | 体积 | 下载链接 |
 | --- | --- | :---: | :---: | :---: | :---: |
 | **GTCRN 神经网络语音增强（ONNX Runtime）**<br>`com.bilab.plugin.audio.ort` | 提供 GTCRN DNS3 ONNX 模型与 ONNX Runtime 原生运行时，启用播放器神经降噪与人声增强。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.0.2`<br><sub>API 1</sub> | `25.25 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/audio-ort-v1.0.2/bilab-audio-ort-v1.0.2.bilp) |
-| **视频实时插帧运行时（QCOM & RIFE v4.6）**<br>`com.bilab.plugin.frame.rife` | 提供 QCOM 运动块匹配与 RIFE v4.6 Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.0.4`<br><sub>API 1</sub> | `16.50 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.4/bilab-frame-rife-v1.0.4.bilp) |
+| **视频实时插帧运行时（QCOM & RIFE v4.22 Lite）**<br>`com.bilab.plugin.frame.rife` | 提供 QCOM 运动块匹配与 RIFE v4.22 Lite Vulkan/ncnn 插帧引擎、窗口几何库及模型权重。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.1.1`<br><sub>API 2</sub> | `15.06 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/frame-rife-v1.1.1/bilab-frame-rife-v1.1.1.bilp) |
 | **AI 评论分类器运行时（OjinjinNet + MeguvizCAC）**<br>`com.bilab.plugin.comment.classifier` | 提供精简版 ONNX Runtime 原生推理运行时与统一分词/级联推理引擎，零权重打包，支持按需下载 OjinjinNet、MeguvizCAC 与自定义本地模型。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.1.3`<br><sub>API 2</sub> | `25.28 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.3/bilab-comment-classifier-v1.1.3.bilp) |
 | **商单片段跳过（SponsorBlock）**<br>`com.bilab.plugin.sponsorblock` | 独立纯 DEX 商单片段跳过插件，内置 3 个社区服务器预设（bsb.prts.cc、bsb.nkbe.top、bsb.mugendaimewtype.com）与可选自定义 HTTPS 地址，可在插件设置中切换。 | `纯 DEX（全架构）` | `v1.0.0`<br><sub>API 2</sub> | `18.28 KiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/sponsorblock-v1.0.0/bilab-sponsorblock-v1.0.0.bilp) |
 | **超分自动场景识别运行时（MobileNetV3-Small INT8）**<br>`com.bilab.plugin.visual.sr_cls` | 提供 MobileNetV3-Small INT8（BIL2）场景识别权重与 ARM NEON 原生推理库，仅在开启「画质增强 → 实时自动」时按需加载，动态切换 2D 动漫与实拍/通用超分方案。 | `arm64-v8a`<br>`armeabi-v7a` | `v1.0.0`<br><sub>API 2</sub> | `1.16 MiB` | [下载 `.bilp`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/visual-sr-cls-v1.0.0/bilab-visual-sr-cls-v1.0.0.bilp) |
@@ -83,7 +83,7 @@
 | 插件 ID | 包文件名 | Release Tag | 字节大小 | `SHA-256` |
 | --- | --- | :---: | :---: | --- |
 | `com.bilab.plugin.audio.ort` | `bilab-audio-ort-v1.0.2.bilp` | [`audio-ort-v1.0.2`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/audio-ort-v1.0.2) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/audio-ort-v1.0.2/SHA256SUMS.txt)) | `26476670` | `cbb45f53d5243870e12f6a6e2f406a55280aa56bf96665231e34e1d724dd1957` |
-| `com.bilab.plugin.frame.rife` | `bilab-frame-rife-v1.0.4.bilp` | [`v1.0.4`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/v1.0.4) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/v1.0.4/SHA256SUMS.txt)) | `17304291` | `67c0bf03600bc6b13257e1f685f6f20d868b7f334077af8f6fa7a0019ea1312d` |
+| `com.bilab.plugin.frame.rife` | `bilab-frame-rife-v1.1.1.bilp` | [`frame-rife-v1.1.1`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/frame-rife-v1.1.1) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/frame-rife-v1.1.1/SHA256SUMS.txt)) | `15796699` | `549f1d1af01a0c14d53d0b49f3836d56d46df3cefb5e68fd61c93cad2bb24c67` |
 | `com.bilab.plugin.comment.classifier` | `bilab-comment-classifier-v1.1.3.bilp` | [`comment-classifier-v1.1.3`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/comment-classifier-v1.1.3) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-classifier-v1.1.3/SHA256SUMS.txt)) | `26503183` | `723f07054a8001b1406b2a71f62054dbc8c27e2ae6064af743469181ea2caa56` |
 | `com.bilab.plugin.sponsorblock` | `bilab-sponsorblock-v1.0.0.bilp` | [`sponsorblock-v1.0.0`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/sponsorblock-v1.0.0) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/sponsorblock-v1.0.0/SHA256SUMS.txt)) | `18722` | `9be5503e9545dba7fa0014fb30b35897af1f1363b064babb10fb4d9909817f3d` |
 | `com.bilab.plugin.visual.sr_cls` | `bilab-visual-sr-cls-v1.0.0.bilp` | [`visual-sr-cls-v1.0.0`](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/tag/visual-sr-cls-v1.0.0) ([校验清单](https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/visual-sr-cls-v1.0.0/SHA256SUMS.txt)) | `1214826` | `2dfb52045bac2fdad84b12517c38eef23bda81a193d142418943324c93110d16` |
