@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T11:52:16Z",
+  "generatedAt": "2026-12-30T17:22:01Z",
   "repository": "jichuo1/Bilibili_Innocent_Lab_Plugins",
   "plugins": [
     {
@@ -124,6 +124,28 @@
       "displayNameZhHant": "超分自動場景識別執行環境（MobileNetV3-Small INT8）",
       "summaryZh": "提供 MobileNetV3-Small INT8（BIL2）场景识别权重与 ARM NEON 原生推理库，仅在开启「画质增强 → 实时自动」时按需加载，动态切换 2D 动漫与实拍/通用超分方案。",
       "summaryZhHant": "提供 MobileNetV3-Small INT8（BIL2）場景識別權重與 ARM NEON 原生推論庫，僅於開啟「畫質增強 → 即時自動」時按需載入，動態切換 2D 動漫與實拍/通用超分方案。"
+    },
+    {
+      "pluginId": "com.bilab.plugin.comment.visibility",
+      "displayName": "评论可见性核验",
+      "summary": "Pure-DEX anonymous comment visibility probe with multi-endpoint lookup (seek/dialog/jump/thread), automatic post-send verification, delayed shadowban recheck, thread-health hints, and appeal shortcut.",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minHostVersionCode": 1,
+      "minApiLevel": 2,
+      "maxApiLevel": 2,
+      "supportedAbis": [],
+      "fileName": "bilab-comment-visibility-v1.0.0.bilp",
+      "sizeBytes": 80454,
+      "sha256": "477645127a181d7b58189ce1eb5b9b8c031ea956f74da8fde2a2fbb0f95d0a85",
+      "releaseTag": "comment-visibility-v1.0.0",
+      "downloadUrls": [
+        "https://github.com/jichuo1/Bilibili_Innocent_Lab_Plugins/releases/download/comment-visibility-v1.0.0/bilab-comment-visibility-v1.0.0.bilp"
+      ],
+      "displayNameZh": "评论可见性核验",
+      "displayNameZhHant": "評論可見性核驗",
+      "summaryZh": "独立纯 DEX 评论可见性核验插件，采用多端点匿名公开查询（seek/dialog/jump/reply），支持发评后自动核验、延迟复查“秋后算账”、评论区精选/关闭识别与官方申诉入口。",
+      "summaryZhHant": "獨立純 DEX 評論可見性核驗外掛，採用多端點匿名公開查詢（seek/dialog/jump/reply），支援發評後自動核驗、延遲複查、評論區精選/關閉識別與官方申訴入口。"
     }
   ]
 }
